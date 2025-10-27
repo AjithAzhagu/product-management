@@ -1,0 +1,15 @@
+This directory contains product images.
+
+To add product images:
+1. Upload image files (JPG, PNG, GIF) to this directory
+2. Images will be automatically resized and optimized
+3. Supported formats: JPG, PNG, GIF
+4. Maximum file size: 5MB
+
+Sample images are included in the database for testing:
+- smartphone.jpg
+- laptop.jpg
+- tshirt.jpg
+- jeans.jpg
+- book.jpg
+- tools.jpg
